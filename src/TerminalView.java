@@ -44,6 +44,8 @@ public class TerminalView {
         } else {
             System.out.println("战斗超过最大回合数。");
         }
+        System.out.println("勇者累计伤害：" + BattleLog.heroTotalDamage());
+        System.out.println("魔王累计伤害：" + BattleLog.bossTotalDamage());
         System.out.println("========================================");
     }
 }
