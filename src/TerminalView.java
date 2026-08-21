@@ -38,7 +38,7 @@ public class TerminalView {
     public static void printResult(int heroHp, int bossHp, int round) {
         System.out.println("========================================");
         if (bossHp <= 0) {
-            System.out.println("勇者在第 " + round + " 回合获胜！");
+            System.out.println("勇者凯旋！第 " + round + " 回合结束");
         } else if (heroHp <= 0) {
             System.out.println("勇者在第 " + round + " 回合倒下。");
         } else {
