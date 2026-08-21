@@ -8,7 +8,7 @@ public class BattleRules {
 
     public static int calculateBossDamage(int bossHp, int round) {
         int damage;
-        if (bossHp > 60) {
+        if (bossHp > 70) {
             damage = 8;
         } else if (bossHp > 20) {
             damage = 14;
@@ -23,7 +23,7 @@ public class BattleRules {
     }
 
     public static String bossPhase(int bossHp) {
-        if (bossHp > 60) {
+        if (bossHp > 70) {
             return "普通阶段";
         }
         if (bossHp > 20) {
