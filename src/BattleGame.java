@@ -7,6 +7,7 @@ public class BattleGame {
         int bossHp = BOSS_MAX_HP;
         int round = 1;
 
+        BattleLog.reset();
         TerminalView.printOpening();
 
         while (heroHp > 0 && bossHp > 0 && round <= 20) {
@@ -15,6 +16,7 @@ public class BattleGame {
 
             int heroDamage = BattleRules.calculateHeroDamage(round);
             bossHp = bossHp - heroDamage;
+            BattleLog.recordHeroDamage(heroDamage);
             TerminalView.printHeroAttack(heroDamage, round % 3 == 0);
             if (bossHp <= 0) {
                 break;
@@ -22,6 +24,7 @@ public class BattleGame {
 
             int bossDamage = BattleRules.calculateBossDamage(bossHp, round);
             heroHp = heroHp - bossDamage;
+            BattleLog.recordBossDamage(bossDamage);
             TerminalView.printBossAttack(bossDamage, round % 4 == 0);
             System.out.println();
             round = round + 1;
