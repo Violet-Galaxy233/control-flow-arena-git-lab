@@ -17,7 +17,7 @@ public class TerminalView {
     public static void printHealthBar(String name, int hp, int maxHp) {
         int safeHp = BattleRules.clampHp(hp, maxHp);
         int totalBlocks = maxHp / 5;
-        int filledBlocks = safeHp / 5;
+        int filledBlocks = (safeHp + 4) / 5;
         System.out.print(name + " [");
         for (int position = 1; position <= totalBlocks; position++) {
             System.out.print(position <= filledBlocks ? "#" : "-");
