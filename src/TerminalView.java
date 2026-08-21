@@ -3,7 +3,7 @@ public class TerminalView {
         System.out.println("========================================");
         System.out.println("       CONTROL FLOW ARENA");
         System.out.println("========================================");
-        System.out.println("欢迎来到版本控制竞技场！");
+        System.out.println("欢迎来到版本控制竞技场222！");
         System.out.println("勇者进入竞技场。魔王已经苏醒。\n");
     }
 
